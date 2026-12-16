@@ -170,14 +170,14 @@ Agile approaches commonly combine both iterative and incremental development.
 Agile is not just a methodology or a set of practices. It is a mindset defined by values, guided by principles, and demonstrated through different practices.
 
 
-* *Key Characteristics of Agile*
+Key Characteristics of Agile
 
-* Agile follows an iterative and incremental approach.
-* Focuses on customer collaboration and continuous feedback.
-* Encourages flexibility and adaptability.
-* Delivers working software frequently.
-* Promotes communication between business and technical teams.
-* Welcomes changing requirements, even during development.
+    * Agile follows an iterative and incremental approach.
+    * Focuses on customer collaboration and continuous feedback.
+    * Encourages flexibility and adaptability.
+    * Delivers working software frequently.
+    * Promotes communication between business and technical teams.
+    * Welcomes changing requirements, even during development.
 
 
 ## 2. Agile – Iterative and Incremental Approach
@@ -186,42 +186,43 @@ Agile combines two important concepts: Iterative and Incremental development.
 
 * *2.1 Iterative Approach*
 
-Meaning: Repeating a development cycle to review, improve, and refine the existing functionality.
+  Meaning: Repeating a development cycle to review, improve, and refine the existing functionality.
 
-* The same functionality can be improved through multiple iterations.
-* Feedback is collected regularly.
-* Improvements are made based on customer expectations.
-* Each iteration helps improve the quality of the product.
+    * The same functionality can be improved through multiple iterations.
+    * Feedback is collected regularly.
+    * Improvements are made based on customer expectations.
+    * Each iteration helps improve the quality of the product.
 
-* Example: Developing a Login Page
-- Iteration 1: Develop a basic login page.
-- Iteration 2: Improve the user interface.
-- Iteration 3: Add input validation and error messages.
-- Iteration 4: Improve security and usability.
+  * Example: Developing a Login Page
 
-* The existing login functionality is continuously improved.
+    - Iteration 1: Develop a basic login page.
+    - Iteration 2: Improve the user interface.
+    - Iteration 3: Add input validation and error messages.
+    - Iteration 4: Improve security and usability.
+
+  * The existing login functionality is continuously improved.
 
 * *2.2 Incremental Approach*
 
-Meaning: Building and delivering new functionality in smaller parts and adding them to the existing product.
+  Meaning: Building and delivering new functionality in smaller parts and adding them to the existing product.
 
-* The product is divided into smaller modules or features.
-* Each increment adds new functionality.
-* Customers can start using completed features.
-* The product grows with every increment.
+    * The product is divided into smaller modules or features.
+    * Each increment adds new functionality.
+    * Customers can start using completed features.
+    * The product grows with every increment.
 
-Example: Developing an Online Shopping Application
+   * Example: Developing an Online Shopping Application
 
-- Increment 1: User Registration and Login.
-- Increment 2: Product Browsing.
-- Increment 3: Shopping Cart.
-- Increment 4: Payment Integration.
-- Increment 5: Order Tracking.
+    - Increment 1: User Registration and Login.
+    - Increment 2: Product Browsing.
+    - Increment 3: Shopping Cart.
+    - Increment 4: Payment Integration.
+    - Increment 5: Order Tracking.
 
-Each increment adds new functionality to the existing application.
+   * Each increment adds new functionality to the existing application.
 
 
-3. How Does Agile Work?
+## 3. How Does Agile Work?
 
 In traditional development approaches, customers may need to wait until the complete product is developed before receiving the final deliverable.
 
@@ -234,25 +235,21 @@ In traditional development approaches, customers may need to wait until the comp
 - Collect customer feedback.
 - Incorporate feedback and improvements into future Sprints.
 
-This cycle continues until the product meets the business requirements.
+  This cycle continues until the product meets the business requirements.
 
-4. Important Benefits of Agile
+## 4. Important Benefits of Agile
 
 * *4.1. Faster Delivery*
-
-Customers do not need to wait for the entire software product. They can receive usable functionality through smaller releases.
+    - Customers do not need to wait for the entire software product. They can receive usable functionality through smaller releases.
 
 * *4.2. Flexibility*
-
-Changes in business requirements can be accommodated during development.
+    - Changes in business requirements can be accommodated during development.
 
 * *4.3. Continuous Feedback*
-
-Customers and stakeholders can review working functionality and provide feedback regularly.
+    - Customers and stakeholders can review working functionality and provide feedback regularly.
 
 * *4.4. Better Collaboration*
-
-Agile encourages strong communication and collaboration between:
+    - Agile encourages strong communication and collaboration between:
 
     - Customers
     - Product Owners
@@ -261,11 +258,11 @@ Agile encourages strong communication and collaboration between:
     - Testers
     - Scrum Masters
 
-5. Continuous Improvement
+## 5. Continuous Improvement
 
 Teams regularly review their work, identify problems, and improve their development process.
 
-6. Key Takeaways
+## 6. Key Takeaways
     - Agile is a mindset based on values and principles.
     - Agile combines iterative and incremental development.
     - Iterative means continuously improving existing functionality.
@@ -275,7 +272,7 @@ Teams regularly review their work, identify problems, and improve their developm
     - Working software is delivered frequently.
     - Continuous improvement helps teams deliver better products.
 
-* Remember:
+   * Remember:
     - Iterative = Improve what already exists.
     - Incremental = Add something new.
     - Agile = Deliver value continuously through collaboration, feedback, and adaptability.
