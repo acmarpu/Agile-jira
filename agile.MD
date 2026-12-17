@@ -116,12 +116,12 @@ This approach provides planning discipline while allowing flexibility.
 
 | Criteria | Predictive | Iterative | Incremental | Hybrid |
 |---|---|---|---|---|
-| Planning | Mostly upfront | Repeated | Progressive | Both |
-| Development | Sequential | Repeated cycles | Smaller deliveries | Combined |
-| Feedback | Usually later | Regular | At each delivery | Regular where needed |
-| Changes | Less flexible | Highly flexible | Flexible | Flexible |
-| Delivery | Generally at the end | Improved versions | Usable parts | Depends on approach |
-| Example | Waterfall | Repeated improvements | Feature-by-feature delivery | Predictive + Agile |
+| **Planning** | Mostly upfront | Repeated | Progressive | Both |
+| **Development** | Sequential | Repeated cycles | Smaller deliveries | Combined |
+| **Feedback** | Usually later | Regular | At each delivery | Regular where needed |
+| **Changes** | Less flexible | Highly flexible | Flexible | Flexible |
+| **Delivery** | Generally at the end | Improved versions | Usable parts | Depends on approach |
+| **Example** | Waterfall | Repeated improvements | Feature-by-feature delivery | Predictive + Agile |
 
 ---
 
@@ -153,10 +153,10 @@ Agile approaches commonly combine both iterative and incremental development.
 
 **Remember:**
 
-- Predictive = Plan first, execute sequentially.
-- Iterative = Build, review, and improve.
-- Incremental = Build and deliver in parts.
-- Hybrid = Combine structured planning and flexibility.
+- **Predictive**  = Plan first, execute sequentially.
+- **Iterative**   = Build, review, and improve.
+- **Incremental** = Build and deliver in parts.
+- **Hybrid**      = Combine structured planning and flexibility.
 
 
 -------------------------------------------------------------------------------
@@ -287,7 +287,7 @@ Agile is a mindset based on 4 Values, 12 Principles and different Practices that
 
 2. Four Agile Values
 
-|---------------------------|------------------------------------------|
+
 |      Agile Value          |         Simple Meaning                   |
 |---------------------------|------------------------------------------|
 |Individuals and interactions over processes and tools | People and communication matter most.|
