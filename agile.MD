@@ -316,7 +316,7 @@ Agile is a mindset based on 4 Values, 12 Principles and different Practices that
 Practices are the activities and techniques teams use to apply Agile values and principles.
 
 
-|---------------------------|------------------------------------------|
+
 |      Practice             |         Purpose                          |
 |---------------------------|------------------------------------------|
 |Sprint Planning | Plan the upcoming Sprint.|
